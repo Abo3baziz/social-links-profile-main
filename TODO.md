@@ -1,0 +1,3 @@
+- [ ] add the font
+- [ ] add animation for the buttons 
+- [ ] add throttling for the page to display loading skeleton 
